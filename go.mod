@@ -8,7 +8,7 @@ require (
 	golang.org/x/sync v0.21.0
 	google.golang.org/protobuf v1.36.12
 	istio.io/api v1.28.10
-	istio.io/client-go v1.28.10
+	istio.io/client-go v1.28.2
 	k8s.io/api v0.34.13
 	k8s.io/apimachinery v0.34.13
 	k8s.io/client-go v0.34.13
